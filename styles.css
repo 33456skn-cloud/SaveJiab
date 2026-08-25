@@ -18,6 +18,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 2rem;
             padding: 1.2rem 5%;
             background: rgba(255, 255, 255, 0.95);
             position: fixed;
@@ -33,18 +34,33 @@
             font-weight: 700;
             color: #2e7d32;
             cursor: pointer;
+            margin-left: auto;
+            text-decoration: none;
         }
 
         .logo span {
             color: #81c784;
         }
 
+        nav {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
         nav a {
             text-decoration: none;
             color: #444;
-            margin: 0 1.5rem;
+            margin: 0 1rem 0 0;
             font-weight: 600;
             transition: color 0.3s ease;
+        }
+
+        .nav-left {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            flex-wrap: wrap;
         }
 
         nav a:hover {
@@ -454,6 +470,89 @@
             line-height: 1.8;
             margin: 0 auto 2rem;
             max-width: 700px;
+        }
+
+        .about-hero-content {
+            text-align: left;
+            margin-left: 0;
+            max-width: 860px;
+        }
+
+        .about-meta {
+            margin-top: 1.2rem;
+            display: grid;
+            gap: 0.5rem;
+            color: #edf8ed;
+            font-size: 1rem;
+        }
+
+        .about-layout {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .left-heading {
+            text-align: left;
+        }
+
+        .left-heading h2 {
+            text-align: left;
+        }
+
+        .about-team-text p {
+            color: #4d5f4c;
+            line-height: 1.9;
+            margin-bottom: 1rem;
+        }
+
+        .about-photo-card {
+            background: white;
+            border: 1px solid rgba(46, 125, 50, 0.12);
+            padding: 1.5rem;
+            box-shadow: 0 8px 20px rgba(38, 90, 47, 0.08);
+        }
+
+        .about-group-image {
+            display: block;
+            width: 100%;
+            height: 330px;
+            object-fit: contain;
+            background: linear-gradient(135deg, #eaf6ea 0%, #dfeee0 100%);
+            border-radius: 18px;
+            border: 2px solid rgba(46, 125, 50, 0.12);
+            padding: 0.75rem;
+        }
+
+        .about-photo-card p {
+            text-align: center;
+            margin-top: 0.9rem;
+            font-weight: 600;
+            color: #224c26;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .team-card {
+            background: white;
+            border: 1px solid rgba(46, 125, 50, 0.12);
+            padding: 1.8rem;
+            box-shadow: 0 8px 20px rgba(38, 90, 47, 0.08);
+        }
+
+        .team-card h3 {
+            color: #1b5e20;
+            margin-bottom: 0.8rem;
+        }
+
+        .team-card p {
+            color: #4d5f4c;
+            line-height: 1.8;
         }
 
         .content-section {
